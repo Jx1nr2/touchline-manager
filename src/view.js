@@ -12,7 +12,8 @@ const brand='<svg width="35" height="40" viewBox="0 0 36 40"><path fill="var(--c
 const team=i=>'<span class="team">'+badge(i)+names[i]+'</span>',btn=(text,action,cls='btn',dis=false)=>'<button class="'+cls+'" onclick="'+action+'" '+(dis?'disabled':'')+'>'+text+'</button>'
 const form=t=>'<span class="form">'+t.form.slice(-5).map(f=>'<i class="'+f+'">'+({w:'胜',d:'平',l:'负'})[f]+'</i>').join('')+'</span>'
 function save(){try{localStorage.setItem(slotKey(s.saveSlot??s.id),JSON.stringify(s));localStorage.setItem('last-played-v3',s.saveSlot??s.id);saved=true}catch{saved=false}}
-function nav(p){
+function nav(p,category='table'){
+ if(p===2){if(page!==2||category==='table')boardClub=-1;boardKey=category;boardPage=0}
  page=p;viewRound=s.r;focusRound=s.r;render();window.scrollTo(0,0)
 }
 function dialog(title,html){
@@ -24,7 +25,7 @@ function render(){
  syncEnergy()
  save()
  if(document.body.dataset.active!==String(s.id)||!document.documentElement.style.getPropertyValue('--home').startsWith('url')){applyTheme(s.id);document.body.dataset.active=s.id}
- const tabs=['主帅中心','赛程','积分榜','转会市场','执教日志','球队阵容']
+ const tabs=['主帅中心','赛程','联赛榜单','转会市场','执教日志','球队阵容']
  $('bar').innerHTML='<div class="wrap"><button class="logo" onclick="clubs()" title="更换球队">'+brand+'英超主帅</button><nav>'+[0,5,1,2,3,4].map(i=>btn(ico(['home','calendar','table','swap','book','people'][i])+tabs[i]+(i===3&&winOpen()?'<em></em>':''),'nav('+i+')',(page===i||page===6&&i===1)?'active':'')).join('')+'</nav><div class="tools">'+btn(ico('save',18)+(saved?'已保存':'未保存'),'settings()','link saveLink')+'<button class="icon" aria-label="设置" title="设置" onclick="settings()">'+ico('gear',22)+'</button></div></div>'
  root.innerHTML=[office,schedule,league,transfers,journal,sqPage,()=>reportPage(viewRound)][page]()
 }
@@ -52,7 +53,7 @@ function status(){
 }
 function mini(){
  let t=table(),start=clamp(rank()-3,0,15)
- return '<section class="box mini"><div class="heading"><h3>'+ico('table')+(start===15?'保级形势':'积分形势')+'</h3>'+btn('完整榜单'+ico('right',14),'nav(2)','link')+'</div>'+t.slice(start,start+5).map((x,i)=>'<div class="row '+(x===me()?'mine':'')+'"><b>'+ (start+i+1)+'</b>'+team(x.id)+'<span>'+x.pts+' 分</span></div>').join('')+'</section>'
+ return '<section class="box mini"><div class="heading"><h3>'+ico('table')+(start===15?'保级形势':'积分形势')+'</h3>'+btn('积分榜'+ico('right',14),'nav(2)','link')+'</div>'+t.slice(start,start+5).map((x,i)=>'<div class="row '+(x===me()?'mine':'')+'"><b>'+ (start+i+1)+'</b>'+team(x.id)+'<span>'+x.pts+' 分</span></div>').join('')+'<div class="lb-shortcuts">'+boardLinks()+'</div></section>'
 }
 function action(i){
  let st=s.step
@@ -101,8 +102,8 @@ function schedule(){
  let rows=filterMine?Array.from({length:38},(_,i)=>[i+1,match(i+1)]).sort(([x],[y])=>((x-s.r+38)%38)-((y-s.r+38)%38)):week(focusRound).map(m=>[focusRound,m])
  return panel('赛程中心','英国当地日期 · '+(s.season?'本赛季为游戏模拟。':'前 16 轮为真实赛果，第 17 轮起为游戏模拟。')+'点击本队已模拟的场次回看战报，其他场次可查看同轮对阵。','<div class="actions">'+btn(names[s.id],'filterMine=true;render()',filterMine?'primary':'btn')+btn('全联赛','filterMine=false;render()',filterMine?'btn':'primary')+(!filterMine?'<select aria-label="选择轮次" onchange="focusRound=+this.value;render()">'+Array.from({length:38},(_,i)=>'<option '+(focusRound===i+1?'selected':'')+' value="'+(i+1)+'">第 '+(i+1)+' 轮</option>').join('')+'</select>':'')+'</div>'+gamesHTML(rows))
 }
-function league(){
- return panel('英超积分榜',''+seasonLabel()+' 赛季 · 已赛 '+me().form.length+' 轮　｜　蓝线为前四，红线为降级区。点击队名查看球员。','<div class="scroll"><table><thead><tr>'+['排名','球队','场次','胜','平','负','进球','失球','净胜','积分','近五场'].map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+table().map((t,i)=>'<tr class="'+(t===me()?'mine':'')+'">'+[i+1,btn(team(t.id),'inspectClub('+t.id+')','teamBtn'),t.form.length,t.w,t.d,t.l,t.gf,t.ga,sign(t.gd),'<b>'+t.pts+'</b>',form(t)].map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>')
+function leagueTable(){
+ return '<section class="box lb-standings"><small>蓝线为前四，红线为降级区。点击队名查看球员。</small><div class="scroll"><table><thead><tr>'+['排名','球队','场次','胜','平','负','进球','失球','净胜','积分','近五场'].map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+table().map((t,i)=>'<tr class="'+(t===me()?'mine':'')+'">'+[i+1,btn(team(t.id),'inspectClub('+t.id+')','teamBtn'),t.form.length,t.w,t.d,t.l,t.gf,t.ga,sign(t.gd),'<b>'+t.pts+'</b>',form(t)].map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></section>'
 }
 function trend(){
  let arr=s.positions

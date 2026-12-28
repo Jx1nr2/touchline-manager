@@ -33,11 +33,11 @@ function loadAssets() {
 }
 
 // These files share a script scope. Load the overrides after the base game, then boot.
-const styles = ['style', 'theme', 'report', 'drama', 'season', 'ratings', 'updates'];
+const styles = ['style', 'theme', 'report', 'drama', 'season', 'ratings', 'updates', 'leaderboards'];
 const modules = [
   'data', 'engine', 'rating', 'position', 'squad', 'view', 'career', 'squad-view',
   'report', 'drama', 'agency', 'matchday', 'market-view', 'evolution', 'workload',
-  'situations', 'bargaining', 'boot'
+  'situations', 'bargaining', 'league-stats', 'leaderboards', 'boot'
 ];
 
 function build() {

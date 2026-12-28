@@ -202,6 +202,6 @@ function reportPage(round){
   return profile(p.code,face(p.code,38)+'<span>'+name(p.code)+'<small>'+duration+'</small></span><small>'+(p.red?'<span class="redFlag" title="红牌"></span>':p.cards?caution:'')+figures+'</small><b>'+p.rating.toFixed(1)+'</b>'+ico('right',14))
  }
  const grades='<details class="box rpt-grades"><summary>出场球员评分<span>查看球员资料与六维能力</span></summary><div>'+ids.map((id,i)=>'<div><h3>'+badge(id,23)+names[id]+'</h3>'+ratings.filter(p=>p.side===i).map(gradeRow).join('')+'</div>').join('')+'</div></details>'
- return '<div class="rpt-page">'+heading+banner+'<div class="rpt-grid"><div class="rpt-sidebar">'+potm+statsPanel+tactics+'</div>'+timeline+'</div>'+grades+other+'<div class="rpt-toolbar"><small>比赛事件、技术统计和评分均为模拟结果。</small>'+proceed+'</div></div>'
+ return '<div class="rpt-page">'+heading+banner+'<div class="rpt-grid"><div class="rpt-sidebar">'+potm+statsPanel+tactics+'</div>'+timeline+'</div>'+grades+other+'<div class="lb-shortcuts">'+boardLinks()+'</div><div class="rpt-toolbar"><small>比赛事件、技术统计和评分均为模拟结果。</small>'+proceed+'</div></div>'
 }
 

@@ -105,7 +105,7 @@ function applyMatchEvolution(report,aiBefore={}){
  for(const b of report.bookings)punish(b)
  for(const r of report.ratings){training(r.code,r.minutes,r.rating,r.side!==report.ids.indexOf(s.id));for(const part of r.positions||[])positionTraining(playerByCode(r.code),part.role,part.minutes,r.rating)}
  // All other domestic clubs use the actual simulated result with plausible rotation and minutes.
- const detailed=new Set(report.ids)
+ const detailed=new Set(report.ids),appearances={}
  for(const m of week(s.r)){
   for(let j=1;j<=2;j++){
    const id=m[j];if(detailed.has(id))continue
@@ -113,7 +113,9 @@ function applyMatchEvolution(report,aiBefore={}){
    const played=new Set(xi.map(p=>p.code))
    const reserves=players(id).filter(p=>p.pos!=='GK'&&!played.has(p.code)&&!s.discipline[p.code]?.ban&&!s.discipline[p.code]?.injury&&!s.transactions.some(t=>t.mode==='loan'&&t.code===p.code&&t.from===m[3-j]))
    const change=xi.slice(1).sort((a,b)=>condition(a).fitness-condition(b).fitness).slice(0,Math.min(reserves.length,pick([3,4,5])))
-   function run(p,role,minutes){
+   appearances[id]=[]
+   function run(p,role,minutes,start=0){
+    appearances[id].push({p,role,minutes,start})
     const grade=clamp(6.5+(goals-against)*.23+(Math.random()-.5)*1.3-(100-positionFamiliarity(p,role))*.014,4,9)
     training(p.code,minutes,grade,true);positionTraining(p,role,minutes,grade)
     spendFitness(p,role,trainingBase[id],minutes)
@@ -122,10 +124,11 @@ function applyMatchEvolution(report,aiBefore={}){
    for(const [i,p] of xi.entries()){
     let role=slotRoles[i],sub=change.includes(p)?reserves.sort((a,b)=>strength(b,role)-strength(a,role)).shift():null
     let minutes=sub?pick([55,62,68,74,80]):90
-    run(p,role,minutes);if(sub)run(sub,role,90-minutes)
+    run(p,role,minutes);if(sub)run(sub,role,90-minutes,minutes)
    }
   }
  }
+ recordLeagueRound(s.r,appearances,report)
  for(const p of foreignPlayers){
   if(owner(p.code)<20)continue
   const minutes=Math.random()<clamp((p.starts||0)/16,.12,.9)?pick([65,80,90]):Math.random()<.35?25:0
@@ -153,7 +156,7 @@ function ending(){
  const v=s.review,t=table(),y=me(),games=y.form.slice(s.season?0:16),stats=['w','d','l'].map(x=>games.filter(g=>g===x).length)
  const title=names[s.id]+(v.place===1?' 夺冠！':v.place<=v.target?' 达成目标':' 未达目标')
  const offer=v.offers.map(o=>'<div class="career-offer">'+badge(o.id,44)+'<div><b>'+names[o.id]+'</b><small>目标 '+objective(o.id)+' · 邀请意愿 '+o.interest+'%</small></div>'+btn('接受邀请','confirmNext('+o.id+')','btn',v.ended)+'</div>').join('')
- return '<section class="hero scene0">'+lineupBanner()+'<div class="kicker"><strong>赛季收官</strong> '+seasonLabel()+'</div><h1 class="sm">'+title+'</h1><p>第 '+v.place+' 名 · '+y.pts+' 分 · 执教 '+stats.join(' / ')+'（胜 / 平 / 负）</p>'+btn('最终积分榜','nav(2)','glass')+'</section><section class="box page"><h2>教练生涯 · 赛季评估</h2><p>董事会评价 '+v.score+' / 100　·　信任 '+s.trust+'　·　声望 '+s.reputation+'</p><p>'+(v.renew?'董事会愿意续约。':'董事会不再提供续约合同。')+'</p>'+trend()+'<h3>开启下一赛季</h3><p>保留当前世界、球员成长和已完成的转会；租借到期后归还母队。现有数据仅覆盖这 20 家俱乐部的完整阵容，跨赛季暂采用固定联赛名单。</p><div class="actions">'+btn('继续执教 '+names[s.id],'confirmNext('+s.id+')','primary',!v.renew||v.ended)+btn('结束执教','confirmRetire()','btn',v.ended)+'</div><h3>其他球队邀请</h3>'+(offer||'<p>暂无符合条件的邀请。</p>')+(v.ended?'<p class="bad">此段执教生涯已结束。可查看日志或返回选队开启独立生涯。</p>':'')+'<h3>历年执教记录</h3>'+s.careerHistory.map(h=>'<p>'+h.label+' · '+names[h.id]+' · 第 '+h.place+' 名 · '+h.pts+' 分 · 董事会 '+h.score+'</p>').join('')+'</section>'
+ return '<section class="hero scene0">'+lineupBanner()+'<div class="kicker"><strong>赛季收官</strong> '+seasonLabel()+'</div><h1 class="sm">'+title+'</h1><p>第 '+v.place+' 名 · '+y.pts+' 分 · 执教 '+stats.join(' / ')+'（胜 / 平 / 负）</p>'+btn('最终积分榜','nav(2)','glass')+'</section><section class="box page"><h2>教练生涯 · 赛季评估</h2><p>董事会评价 '+v.score+' / 100　·　信任 '+s.trust+'　·　声望 '+s.reputation+'</p><p>'+(v.renew?'董事会愿意续约。':'董事会不再提供续约合同。')+'</p>'+trend()+seasonPrizes()+'<h3>开启下一赛季</h3><p>保留当前世界、球员成长和已完成的转会；租借到期后归还母队。现有数据仅覆盖这 20 家俱乐部的完整阵容，跨赛季暂采用固定联赛名单。</p><div class="actions">'+btn('继续执教 '+names[s.id],'confirmNext('+s.id+')','primary',!v.renew||v.ended)+btn('结束执教','confirmRetire()','btn',v.ended)+'</div><h3>其他球队邀请</h3>'+(offer||'<p>暂无符合条件的邀请。</p>')+(v.ended?'<p class="bad">此段执教生涯已结束。可查看日志或返回选队开启独立生涯。</p>':'')+'<h3>历年执教记录</h3>'+s.careerHistory.map(h=>'<p>'+h.label+' · '+names[h.id]+' · 第 '+h.place+' 名 · '+h.pts+' 分 · 董事会 '+h.score+'</p>').join('')+'</section>'
 }
 function confirmNext(id){if(s.step!==4||s.review.ended||!(id===s.id?s.review.renew:s.review.offers.some(o=>o.id===id)))return
  dialog('开启下一赛季','<p>确认'+(id===s.id?'继续执教':'接受邀请并执教')+names[id]+'？将延续现有球员、已经完成的永久转会及培养成果。</p><div class="actions">'+btn('取消','modal.close()')+btn('确认开启','nextSeason('+id+')','primary')+'</div>')
@@ -203,6 +206,7 @@ function nextSeason(id){
  s.transactions=[];s.aiMoves=[];s.news=[];s.reports={};s.used=[];s.postDeck=[];s.practice=[0,0,0];s.plot={seen:[],pending:[]};s.story=null;s.storyStamp=null;s.matchDay=null;s.positions=[rank()];s.log=[];s.signed=[];s.sold=[];s.pledge=0;s.review=null;s.prediction=null;s.forecast=null;s.promoted=null;s.state={}
  replenish(outgoing,id)
  fitnessSetup(true)
+ leagueStatsReady()
  modal.close();prepare();resetMarket();nav(0)
  log('新赛季开启',names[id]+' · '+seasonLabel()+' · 阵容与历史已继承');save();render()
 }

@@ -34,11 +34,12 @@ function showPlayer(code){
  const note=String(abilityNote(p)).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
  const guide='<details class="ability-note"><summary>评分依据</summary><p>'+note+'</p><p>基础综合按位置加权计算六项能力。'+(own?'当日状态和体能满分 100，本场预计能力最高 99。':'')+'</p></details>'
  const panel='<div class="skills"><div>'+radar(p.skills,p.pos==='GK'?keeperNames:attrNames)+'</div><div><h3>战术适配</h3>'+fitBars(plans.map((_,i)=>tacticAffinity(p,i)))+guide+'</div></div>'
- const record=p.foreign?'<b>'+p.league+'</b>　出场 '+p.appearances+' 次 · 首发 '+p.starts+' 次 · '+p.goals+' 球 · '+p.assists+' 助攻':'<b>前 16 轮</b>　出场 '+p.minutes+' 分钟 · '+facts
- const career=ratings.length?'<p><b>生涯战报</b>　'+ratings.length+' 场 · '+(p.pos==='GK'?stats.saves+' 次扑救':stats.goals+' 球 · '+stats.assists+' 助')+' · 均分 '+(sum(ratings.map(x=>x.rating))/ratings.length).toFixed(1)+'</p>':''
- const details='<div class="record">'+termsLine(p)+'<p>'+record+'</p>'+career+growthHTML(p)+'</div>'
+ const record=p.foreign?'<b>'+p.league+'</b>　出场 '+p.appearances+' 次 · 首发 '+p.starts+' 次 · '+p.goals+' 球 · '+p.assists+' 助攻':'<b>2026/27 前 16 轮</b>　出场 '+p.minutes+' 分钟 · '+facts
+ const career=ratings.length?'<p><b>本季主帅战报</b>　'+ratings.length+' 场 · '+(p.pos==='GK'?stats.saves+' 次扑救':stats.goals+' 球 · '+stats.assists+' 助')+' · 均分 '+(sum(ratings.map(x=>x.rating))/ratings.length).toFixed(1)+'</p>':''
+ const inBoard=page===2&&boardKey!=='table'
+ const details='<div class="record">'+(inBoard?'':leagueProfile(p))+termsLine(p)+'<p>'+record+'</p>'+career+growthHTML(p)+'</div>'
  const mapLink=btn('查看位置分布','showRoleMap('+p.code+')','link')
- dialog('球员档案','<div class="ability-profile">'+profile+status+(own&&s.step<=2?'<details class="fullProfile"><summary>查看六维、战术与生涯资料</summary>'+panel+mapLink+details+'</details>'+swapOptions(p):positionMapHTML(p)+panel+details)+'</div>')
+ dialog('球员档案','<div class="ability-profile">'+profile+(inBoard?leagueProfile(p):'')+status+(own&&s.step<=2&&!inBoard?'<details class="fullProfile"><summary>查看六维、战术与生涯资料</summary>'+panel+mapLink+details+'</details>'+swapOptions(p):positionMapHTML(p)+panel+details)+'</div>')
 }
 function showRoleMap(code){
  const p=playerByCode(code)

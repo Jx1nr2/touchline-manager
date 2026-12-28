@@ -15,6 +15,7 @@ function gameReady(){
   if(s.step===2){freezeTeam();if(s.preFitness)s.matchDay.initial.forEach((c,i)=>s.matchDay.before[c]=s.preFitness[i]);halfCards()}
  }
  fitnessSetup()
+ leagueStatsReady()
 }
 function daily(p){
  return clamp(Math.round(72+(s.mood-55)*.08+(Math.random()-.5)*44),25,99)

@@ -1,0 +1,126 @@
+/* League tables */
+.lb-heading small{margin-top:4px}
+.lb-tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;padding:5px;background:#141921;border:1px solid var(--line);border-radius:13px;margin:20px 0}
+.lb-tabs button{font-weight:650;color:#b2bcca;border-radius:9px;min-height:41px;transition:background .15s}
+.lb-tabs button:hover,.lb-tools button:hover,.lb-shortcuts button:hover{background:var(--accent);color:#fff}
+.lb-tabs button[aria-pressed=true]{color:var(--clubInk);background:var(--club)}
+.lb-standings{padding:21px 26px}
+.lb-standings>small{margin-bottom:14px}
+.lb-grid{display:grid;grid-template-columns:minmax(255px,28%) minmax(0,1fr);align-items:start;gap:20px;font-variant-numeric:tabular-nums}
+.lb-grid>aside{display:flex;flex-direction:column;gap:16px;min-width:0}
+.lb-star{display:block;width:100%;text-align:left;border-top:2px solid var(--player-accent);padding:0}
+.lb-art{display:block;height:274px;position:relative;isolation:isolate;overflow:hidden;background-position:center;background-size:cover}
+.lb-art:before,.lb-art:after{content:"";position:absolute;inset:0;z-index:-2}
+.lb-art:before{background:linear-gradient(100deg,#0d141efc 0%,#10182080),linear-gradient(155deg,var(--player-deep),transparent 85%),linear-gradient(40deg,transparent 50%,var(--player-accent))}
+.lb-art:after{z-index:0;background:linear-gradient(0deg,#161c25 0%,#121721c9 18%,transparent 52%),repeating-linear-gradient(125deg,transparent 0 10px,#fff1 11px 11.5px);mask-image:linear-gradient(25deg,#000 20%,transparent 69%)}
+.lb-art>.badge{position:absolute;right:-28px;top:-18px;opacity:.23;transform:rotate(-11deg);filter:grayscale(1);z-index:-1}
+.lb-art>.face{position:absolute;right:-5%;bottom:0;object-fit:contain;object-position:bottom;width:75%;height:95%;filter:drop-shadow(-10px 4px 19px #081220a6)}
+.lb-crown,.lb-total,.lb-name{position:absolute;z-index:1;left:21px;text-shadow:0 1px 9px #05081099}
+.lb-crown{top:20px;display:flex;align-items:center;gap:6px;color:#ffda82;font-size:14px;font-weight:750}
+.lb-total{top:58px;font-size:clamp(52px,5vw,72px);line-height:1;font-weight:850;letter-spacing:-2px;font-family:Arial,sans-serif}
+.lb-total small{display:inline;font-size:15px;margin-left:6px;color:#e9edf5}
+.lb-name{bottom:17px;right:16px}
+.lb-name b{display:block;font-size:23px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.lb-name span{display:flex;align-items:center;gap:7px;color:#e1e7ed;font-size:14px;margin-top:4px}
+.lb-star-stats{display:grid;text-align:center;grid-template-columns:repeat(3,1fr);padding:17px 0}
+.lb-star-stats>span+span{border-left:1px solid var(--line)}
+.lb-star-stats b{font-size:19px}
+.lb-more,.lb-best,.lb-tools,.lb-foot,.lb-shortcuts,.lb-prizes button{display:flex;justify-content:space-between;align-items:center}
+.lb-more{margin-inline:20px;border-top:1px solid var(--line);padding:13px 0;color:var(--club);font-size:14px}
+.lb-local{padding:17px 20px}
+.lb-local h3{font-size:15px;padding-bottom:12px}
+.lb-best{width:100%;text-align:left;gap:9px}
+.lb-best>span{font-weight:650;min-width:0;overflow-wrap:anywhere;flex:1}
+.lb-best>b{white-space:nowrap;color:var(--club)}
+.lb-help{padding:2px 8px;color:#ccd5e2;font-size:14px}
+.lb-help small{line-height:1.75;margin-top:6px}
+.lb-help .lb-legacy{color:#edc480}
+.lb-list{min-width:0}
+.lb-tools{padding:18px 22px;gap:10px}
+.lb-tools h3{gap:8px;font-size:19px}
+.lb-tools>div{display:flex;gap:8px}
+.lb-tools select,.lb-tools button{border:1px solid #39414f;border-radius:8px;padding:7px 11px;font-size:13px;background:#202731}
+.lb-tools button[aria-pressed=true]{background:var(--accent);color:var(--club);border-color:var(--club)}
+.lb-line{width:100%;display:grid;gap:6px;grid-template-columns:46px minmax(145px,1fr) 13% 9% 13% 12% 12%;align-items:center;text-align:center;min-height:65px;border-top:1px solid var(--line);padding:7px 15px;font-size:14px;color:#c9d0da}
+.lb-head{background:#12171f;color:var(--soft);font-size:13px;min-height:40px}
+.lb-head span:nth-child(2){text-align:left}
+.lb-head span:last-child{color:var(--club);font-weight:650}
+.lb-own{background:var(--faint);box-shadow:inset 3px 0 var(--club)}
+button.lb-line:hover,.lb-prizes button:hover{background:var(--accent)}
+.lb-rank{font-weight:650;color:#abb7c8;justify-self:center}
+.lb-podium{display:grid;place-items:center;width:26px;height:26px;border-radius:7px;background:#ffd679;color:#40290d}
+.lb-r2{background:#c6d4e3;color:#182a3b}
+.lb-r3{background:#e1a67f}
+.lb-person,.lb-person small{display:flex;align-items:center;gap:12px;text-align:left;min-width:0}
+.lb-person>.face,.lb-best>.face{background:#293340;border-radius:50%;object-position:bottom}
+.lb-person>span{min-width:0}
+.lb-person b,.lb-person small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb-person b{display:block;color:var(--white);font-size:15px}
+.lb-person small{font-size:12px;gap:4px;margin-top:2px}
+.lb-delta{font-size:13px;color:#59e2ae;background:#36cf9619;border-radius:5px;font-weight:650;padding:3px 7px}
+.lb-value{display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--club)}
+.lb-value b{font-size:19px;line-height:1.25}
+.lb-value i{display:block;width:min(90%,68px);height:4px;border-radius:3px;background:linear-gradient(to right,var(--club) var(--amount),#313946 var(--amount))}
+.lb-foot{border-top:1px solid var(--line);padding:16px 22px;font-size:14px;color:var(--soft)}
+.lb-empty{display:grid;justify-items:center;gap:10px;padding:68px 12px;color:var(--soft);border-top:1px solid var(--line);font-size:14px}
+.lb-empty b{font-size:17px;color:#fff}
+.lb-empty svg{width:32px;height:32px;color:#ecc47a}
+.lb-shortcuts{gap:8px;margin-top:14px;padding-top:10px;border-top:1px solid var(--line)}
+.lb-shortcuts .link{flex:auto;justify-content:center;color:var(--club);padding:7px 0;border-radius:7px;font-size:13px;gap:4px}
+.lb-prizes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 28px}
+.lb-prizes button{padding:14px;border:1px solid var(--line);border-radius:12px;background:#202731;text-align:left;font-weight:650}
+.lb-prizes span{flex:1}
+.lb-prizes small{color:#ffda82;margin-bottom:4px}
+@media(max-width:1080px){
+ .lb-grid{gap:13px}
+ .lb-line{grid-template-columns:36px minmax(130px,1fr) 14% 10% 14% 14%;padding-inline:10px}
+ .lb-rate{display:none}
+ .lb-local{padding:14px}
+}
+@media(max-width:880px){
+ .lb-grid{display:flex;flex-direction:column;gap:14px}
+ .lb-grid>aside{display:contents}
+ .lb-list{width:100%;order:2}
+ .lb-help{order:4}
+ .lb-local{width:100%;order:3}
+ .lb-prizes{grid-template-columns:1fr}
+ .lb-art{height:175px}
+ .lb-art>.face{right:6%;width:36%;height:100%}
+ .lb-art>.badge{right:1%;top:-20px}
+ .lb-art:after{background:linear-gradient(8deg,#121720e6,transparent 58%)}
+ .lb-crown{top:12px}
+ .lb-total{top:44px;font-size:46px}
+ .lb-name{bottom:12px}
+ .lb-name b{font-size:20px}
+ .lb-more,.lb-star-stats{display:none}
+}
+@media(max-width:610px){
+ .lb-heading h2{font-size:21px}
+ .lb-tabs{margin:13px 0;grid-template-columns:repeat(3,1fr);gap:3px}
+ .lb-tabs button{font-size:14px;min-height:34px}
+ .lb-grid{gap:12px}
+ .lb-standings{padding:14px 8px}
+ .lb-tools{padding:13px 12px}
+ .lb-tools h3{font-size:16px;gap:5px}
+ .lb-tools>div{gap:5px}
+ .lb-tools select,.lb-tools button{font-size:12px;padding:6px}
+ .lb-tools select{max-width:98px}
+ .lb-person{gap:7px}
+ .lb-person>.face{width:36px;height:36px}
+ .lb-line{grid-template-columns:30px minmax(0,1fr) 48px 47px 54px;gap:3px;min-height:59px;padding-inline:6px;font-size:13px}
+ .lb-head{font-size:11px;min-height:36px}
+ .lb-extra{display:none}
+ .lb-person b{font-size:14px}
+ .lb-person small{font-size:11px}
+ .lb-podium{width:22px;height:22px}
+ .lb-value b{font-size:17px}
+ .lb-name,.lb-crown,.lb-total{left:16px}
+ .lb-art>.face{right:0;width:51%}
+ .lb-name{right:32%}
+}
+@media(max-width:410px){
+ .lb-line{grid-template-columns:27px minmax(0,1fr) 50px 50px}
+ .lb-mins{display:none}
+ .lb-tools h3 small{display:none}
+ .lb-tools select{max-width:87px}
+}
