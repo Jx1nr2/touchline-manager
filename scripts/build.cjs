@@ -18,17 +18,21 @@ function embed(folder, name) {
 function loadAssets() {
   const roster = data('roster');
   const europe = data('europe');
+  const openingMatches = data('openingMatches');
   const artCredits = data('artCredits');
   const photos = {};
   for (const { code } of [...roster.flat(), ...europe]) {
     assert(Number.isInteger(code) && !photos[code], 'Duplicate or invalid player: ' + code);
     photos[code] = embed('portraits', code + '.webp');
   }
+  for (const [code, player] of Object.entries(openingMatches.extra)) {
+    if (player[4] !== false) photos[code] = embed('portraits', code + '.webp');
+  }
   const logos = artCredits.map(team => embed('clubs', team.badge));
   const stadiums = artCredits.slice(0, roster.length).map(team => embed('clubs', team.hero));
   return {
     photos, roster, europe, evidence: data('evidence'), positionMeta: data('positionMeta'),
-    logos, stadiums, artCredits
+    logos, stadiums, artCredits, openingMatches
   };
 }
 
@@ -37,7 +41,7 @@ const styles = ['style', 'theme', 'report', 'drama', 'season', 'ratings', 'updat
 const modules = [
   'data', 'engine', 'rating', 'position', 'squad', 'view', 'career', 'squad-view',
   'report', 'drama', 'agency', 'matchday', 'market-view', 'evolution', 'workload',
-  'situations', 'bargaining', 'league-stats', 'leaderboards', 'boot'
+  'situations', 'bargaining', 'league-stats', 'match-archive', 'leaderboards', 'boot'
 ];
 
 function build() {

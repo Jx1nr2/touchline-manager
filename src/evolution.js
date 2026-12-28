@@ -101,7 +101,7 @@ function punish(b){
  }
  if(b.red)d.ban+=b.second?1:3
 }
-function applyMatchEvolution(report,aiBefore={}){
+function applyMatchEvolution(report,aiBefore={},inactiveBefore=new Set()){
  for(const b of report.bookings)punish(b)
  for(const r of report.ratings){training(r.code,r.minutes,r.rating,r.side!==report.ids.indexOf(s.id));for(const part of r.positions||[])positionTraining(playerByCode(r.code),part.role,part.minutes,r.rating)}
  // All other domestic clubs use the actual simulated result with plausible rotation and minutes.
@@ -109,26 +109,38 @@ function applyMatchEvolution(report,aiBefore={}){
  for(const m of week(s.r)){
   for(let j=1;j<=2;j++){
    const id=m[j];if(detailed.has(id))continue
-   const goals=m[j+2],against=m[7-(j+2)],xi=(aiBefore[id]||aiLineup(id,m[3-j]).map(p=>p.code)).map(playerByCode)
+   const xi=(aiBefore[id]||aiLineup(id,m[3-j]).map(p=>p.code)).map(playerByCode)
    const played=new Set(xi.map(p=>p.code))
-   const reserves=players(id).filter(p=>p.pos!=='GK'&&!played.has(p.code)&&!s.discipline[p.code]?.ban&&!s.discipline[p.code]?.injury&&!s.transactions.some(t=>t.mode==='loan'&&t.code===p.code&&t.from===m[3-j]))
+   const reserves=players(id).filter(p=>p.pos!=='GK'&&!played.has(p.code)&&!inactiveBefore.has(p.code)&&!s.discipline[p.code]?.ban&&!s.discipline[p.code]?.injury&&!s.transactions.some(t=>t.mode==='loan'&&t.code===p.code&&t.from===m[3-j]))
    const change=xi.slice(1).sort((a,b)=>condition(a).fitness-condition(b).fitness).slice(0,Math.min(reserves.length,pick([3,4,5])))
    appearances[id]=[]
    function run(p,role,minutes,start=0){
-    appearances[id].push({p,role,minutes,start})
-    const grade=clamp(6.5+(goals-against)*.23+(Math.random()-.5)*1.3-(100-positionFamiliarity(p,role))*.014,4,9)
-    training(p.code,minutes,grade,true);positionTraining(p,role,minutes,grade)
-    spendFitness(p,role,trainingBase[id],minutes)
-    if(p.pos!=='GK'&&Math.random()<.12*minutes/90)punish({code:p.code,red:Math.random()<.015,second:false})
+    const minute=start+1+Math.floor(Math.random()*minutes)
+    let booking=0
+    if(p.pos!=='GK'&&Math.random()<.12*minutes/90){
+     const red=Math.random()<.015 && appearances[id].filter(x=>x.booking<0).length<2
+     booking=red?-minute:minute
+     punish({code:p.code,red,second:false})
+     if(red)minutes=minute-start
+    }
+    appearances[id].push({p,role,minutes,start,booking})
+    return booking>=0
    }
    for(const [i,p] of xi.entries()){
     let role=slotRoles[i],sub=change.includes(p)?reserves.sort((a,b)=>strength(b,role)-strength(a,role)).shift():null
     let minutes=sub?pick([55,62,68,74,80]):90
-    run(p,role,minutes);if(sub)run(sub,role,90-minutes,minutes)
+    if(run(p,role,minutes)&&sub)run(sub,role,90-minutes,minutes)
    }
   }
  }
  recordLeagueRound(s.r,appearances,report)
+ for(const [id,team] of Object.entries(appearances)){
+  for(const {p,role,minutes} of team){
+   const grade=readLeagueLine(p.code,s.leagueStats.latest).average
+   training(p.code,minutes,grade,true);positionTraining(p,role,minutes,grade)
+   spendFitness(p,role,trainingBase[id],minutes)
+  }
+ }
  for(const p of foreignPlayers){
   if(owner(p.code)<20)continue
   const minutes=Math.random()<clamp((p.starts||0)/16,.12,.9)?pick([65,80,90]):Math.random()<.35?25:0

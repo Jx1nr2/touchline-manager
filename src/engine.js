@@ -151,7 +151,7 @@ function play(i){
  if(s.pledge&&!win)board-=8
  s.pledge=0
  s.mood=clamp(s.mood+delta);s.trust=clamp(s.trust+board)
- const aiBefore=Object.fromEntries(s.teams.filter(t=>t.id!==s.id&&t.id!==opp()).map(t=>[t.id,roundLineup(t.id).map(p=>p.code)]));tickDiscipline();s.hurt=Math.max(0,s.hurt-1)
+ const aiBefore=Object.fromEntries(s.teams.filter(t=>t.id!==s.id&&t.id!==opp()).map(t=>[t.id,roundLineup(t.id).map(p=>p.code)]));const inactiveBefore=new Set(Object.entries(s.discipline).filter(([,d])=>d.ban>0||d.injury>0).map(([code])=>+code));tickDiscipline();s.hurt=Math.max(0,s.hurt-1)
  let tired=matchSquad(s.id).filter(p=>condition(p).fitness<27).length
  let injury=!s.hurt&&Math.random()*100<s.risk+Math.max(0,34-s.energy)*.32+4+tired*.65
  if(injury&&s.r<38)s.hurt=Math.min(2,38-s.r)
@@ -160,7 +160,7 @@ function play(i){
  log(names[m[1]]+' '+m[3]+' : '+m[4]+' '+names[m[2]],s.tip+' · 暂列第 '+rank()+' 名')
  s.positions.push(rank())
  s.reports[s.r]=buildReport()
- matchLoad(s.reports[s.r]);applyMatchEvolution(s.reports[s.r],aiBefore);promiseCheck()
+ matchLoad(s.reports[s.r]);applyMatchEvolution(s.reports[s.r],aiBefore,inactiveBefore);promiseCheck()
  settleSquad(delta,rest,injury)
  s.step=3
  if(!s.postDeck.length)s.postDeck=[0,1,2,3,4,5]

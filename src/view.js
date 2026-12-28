@@ -13,6 +13,7 @@ const team=i=>'<span class="team">'+badge(i)+names[i]+'</span>',btn=(text,action
 const form=t=>'<span class="form">'+t.form.slice(-5).map(f=>'<i class="'+f+'">'+({w:'胜',d:'平',l:'负'})[f]+'</i>').join('')+'</span>'
 function save(){try{localStorage.setItem(slotKey(s.saveSlot??s.id),JSON.stringify(s));localStorage.setItem('last-played-v3',s.saveSlot??s.id);saved=true}catch{saved=false}}
 function nav(p,category='table'){
+ viewedFixture=reportOrigin=null
  if(p===2){if(page!==2||category==='table')boardClub=-1;boardKey=category;boardPage=0}
  page=p;viewRound=s.r;focusRound=s.r;render();window.scrollTo(0,0)
 }
@@ -94,13 +95,17 @@ function panel(title,sub,content){
  return '<section class="box page"><div class="heading"><h2>'+title+'</h2>'+btn('返回主帅中心','nav(0)')+'</div><p>'+sub+'</p>'+content+'</section>'
 }
 function gamesHTML(rows){
- return '<div class="games">'+rows.map(([r,m])=>'<button class="'+([m[1],m[2]].includes(s.id)?'involved':'')+'" onclick="'+(s.reports[r]&&[m[1],m[2]].includes(s.id)?'openReport('+r+')':'filterMine=false;focusRound='+r+';modal.close();navRound()')+'"><small>第 '+r+' 轮 · '+dateStr(m[0])+(s.reports[r]&&[m[1],m[2]].includes(s.id)?' · <b>战报</b>':'')+'</small>'+team(m[1])+'<b>'+(m.length===5?m[3]+' : '+m[4]:'VS')+'</b>'+team(m[2])+'</button>').join('')+'</div>'
+ return '<div class="games">'+rows.map(([r,m])=>{
+  const done=m.length===5, index=s.games.indexOf(m)
+  const go=done?'fixtureReport('+index+')':'filterMine=false;focusRound='+r+';modal.close();navRound()'
+  return '<button class="'+([m[1],m[2]].includes(s.id)?'involved':'')+'" onclick="'+go+'"><small>第 '+r+' 轮 · '+dateStr(m[0])+(done?' · <b>战报</b>':'')+'</small>'+team(m[1])+'<b>'+(done?m[3]+' : '+m[4]:'VS')+'</b>'+team(m[2])+'</button>'
+ }).join('')+'</div>'
 }
 function navRound(){page=1;render();window.scrollTo(0,0)}
 function roundResults(){dialog('第 '+s.r+' 轮战报',gamesHTML(week(s.r).map(m=>[s.r,m])))}
 function schedule(){
  let rows=filterMine?Array.from({length:38},(_,i)=>[i+1,match(i+1)]).sort(([x],[y])=>((x-s.r+38)%38)-((y-s.r+38)%38)):week(focusRound).map(m=>[focusRound,m])
- return panel('赛程中心','英国当地日期 · '+(s.season?'本赛季为游戏模拟。':'前 16 轮为真实赛果，第 17 轮起为游戏模拟。')+'点击本队已模拟的场次回看战报，其他场次可查看同轮对阵。','<div class="actions">'+btn(names[s.id],'filterMine=true;render()',filterMine?'primary':'btn')+btn('全联赛','filterMine=false;render()',filterMine?'btn':'primary')+(!filterMine?'<select aria-label="选择轮次" onchange="focusRound=+this.value;render()">'+Array.from({length:38},(_,i)=>'<option '+(focusRound===i+1?'selected':'')+' value="'+(i+1)+'">第 '+(i+1)+' 轮</option>').join('')+'</select>':'')+'</div>'+gamesHTML(rows))
+ return panel('赛程中心','英国当地日期 · '+(s.season?'本赛季为游戏模拟。':'前 16 轮为历史赛果，第 17 轮起为游戏模拟。')+'点击已完赛场次查看战报、全场最佳和球员评分。','<div class="actions">'+btn(names[s.id],'filterMine=true;render()',filterMine?'primary':'btn')+btn('全联赛','filterMine=false;render()',filterMine?'btn':'primary')+(!filterMine?'<select aria-label="选择轮次" onchange="focusRound=+this.value;render()">'+Array.from({length:38},(_,i)=>'<option '+(focusRound===i+1?'selected':'')+' value="'+(i+1)+'">第 '+(i+1)+' 轮</option>').join('')+'</select>':'')+'</div>'+gamesHTML(rows))
 }
 function leagueTable(){
  return '<section class="box lb-standings"><small>蓝线为前四，红线为降级区。点击队名查看球员。</small><div class="scroll"><table><thead><tr>'+['排名','球队','场次','胜','平','负','进球','失球','净胜','积分','近五场'].map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+table().map((t,i)=>'<tr class="'+(t===me()?'mine':'')+'">'+[i+1,btn(team(t.id),'inspectClub('+t.id+')','teamBtn'),t.form.length,t.w,t.d,t.l,t.gf,t.ga,sign(t.gd),'<b>'+t.pts+'</b>',form(t)].map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></section>'

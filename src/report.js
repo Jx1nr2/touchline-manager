@@ -139,29 +139,33 @@ function buildReport(){
 }
 
 function reportPage(round){
- const r=s.reports?.[round], live=s.step===3&&s.r===round
- const proceed=btn((live?'处理赛后事件':'返回主帅中心')+ico('arrow'),'resumeCareer()','primary rpt-action')
+ const index=viewedFixture??s.games.indexOf(match(round))
+ const r=reportFor(index), live=s.step===3&&s.r===round
+ const neutral=r?.simulated||r?.historical
+ const proceed=viewedFixture!==null?btn('返回赛程'+ico('calendar'),'backToFixtures()','primary rpt-action'):btn((live?'处理赛后事件':'返回主帅中心')+ico('arrow'),'resumeCareer()','primary rpt-action')
  if(!r)return '<section class="box page"><h2>本场暂无详细战报</h2><p>可以在赛程中查看本轮比分。</p>'+proceed+'</section>'
- const {ids,score,half,plan,adjust,stats,events,ratings}=r
- const us=ids.indexOf(s.id),them=1-us,delta=score[us]-score[them]
+ const {ids,score,half,plan,adjust,events,ratings}=r
+ const us=neutral?0:ids.indexOf(s.id),them=1-us,delta=score[us]-score[them]
  const goals=events.filter(e=>e.kind==='goal')
  const sideClass=i=>i===us?'rpt-us':'rpt-them'
- const name=code=>playerByCode(code)?.name||'球员'
- const profile=(code,content,cls='')=>'<button data-player="'+Number(code)+'" onclick="showPlayer(+this.dataset.player)" class="rpt-person '+cls+'" title="查看球员资料">'+content+'</button>'
- const face=(code,n)=>playerByCode(code)?playerFace(playerByCode(code),n):''
+ const name=code=>matchPlayer(code)?.name||'球员'
+ const profile=(code,content,cls='')=>'<button data-player="'+Number(code)+'" onclick="showMatchPlayer(+this.dataset.player)" class="rpt-person '+cls+'" title="查看球员资料">'+content+'</button>'
+ const face=(code,n)=>matchPlayer(code)?playerFace(matchPlayer(code),n):''
+ const archive=neutral?archiveSummary(r,profile,name):null
+ const stats=archive?.stats||r.stats
  const heading='<div class="rpt-toolbar"><div><h2>赛后战报</h2><span>英超 · 第 '+round+' 轮</span></div>'+proceed+'</div>'
  const teamPanel=i=>'<div class="rpt-team">'+badge(ids[i],83)+'<strong>'+names[ids[i]]+'</strong></div>'
- const ground='<div class="rpt-ground">'+ico('pin',15)+grounds[ids[0]]+'　·　'+dateStr(match(round)[0])+'</div>'
- const board='<div class="rpt-scoreboard">'+teamPanel(0)+'<div class="rpt-score"><small>全场结束</small><div>'+score[0]+'<span>:</span>'+score[1]+'</div><small>半场　'+half.join(' : ')+'</small></div>'+teamPanel(1)+'</div>'
+ const ground='<div class="rpt-ground">'+ico('pin',15)+grounds[ids[0]]+'　·　'+dateStr(s.games[index][0])+'</div>'
+ const board='<div class="rpt-scoreboard">'+teamPanel(0)+'<div class="rpt-score"><small>全场结束</small><div>'+score[0]+'<span>:</span>'+score[1]+'</div><small>'+(half?'半场　'+half.join(' : '):'历史赛果')+'</small></div>'+teamPanel(1)+'</div>'
  const movement=r.before-r.place
- const result='<div class="rpt-result"><b>'+names[s.id]+' '+(delta>0?'胜':delta===0?'平':'负')+'</b><span>总分 '+r.pts+' <strong>（+'+(delta>0?3:delta===0?1:0)+'）</strong></span><span>第 '+r.place+' 名'+(movement?' <strong class="'+(movement>0?'good':'bad')+'">'+(movement>0?'↑':'↓')+Math.abs(movement)+'</strong>':'')+'</span></div>'
+ const result=neutral?'<div class="rpt-result arc-result">'+(r.historical?'FPL 逐场记录 · 评分及全场最佳由游戏评定':r.estimated?'旧档补算 · 保留原比分，球员明细为估算':'模拟战报 · '+(delta===0?'双方战平':names[ids[delta>0?0:1]]+' 取胜'))+'</div>':'<div class="rpt-result"><b>'+names[s.id]+' '+(delta>0?'胜':delta===0?'平':'负')+'</b><span>总分 '+r.pts+' <strong>（+'+(delta>0?3:delta===0?1:0)+'）</strong></span><span>第 '+r.place+' 名'+(movement?' <strong class="'+(movement>0?'good':'bad')+'">'+(movement>0?'↑':'↓')+Math.abs(movement)+'</strong>':'')+'</span></div>'
  const pitch=typeof stadiums!=='undefined'&&stadiums[ids[0]]?' style="--rpt-pitch:url('+stadiums[ids[0]]+')"':''
  const banner='<section class="box rpt-banner"'+pitch+'>'+ground+board+result+'</section>'
- const mvp=ratings[0],best=playerByCode(mvp.code)
+ const mvp=ratings[0],best=matchPlayer(mvp.code)
  const line=mvp.saves?mvp.saves+' 次扑救'+(!score[1-mvp.side]&&(mvp.minutes??90)===90?' · 零封':''):mvp.goals||mvp.assists?mvp.goals+' 球 · '+mvp.assists+' 助攻':({GK:'门将',DF:'后卫',MF:'中场',FW:'前锋'})[best?.pos]
  const star='<svg width="17" height="17" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="m10 0 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>'
  const potm='<section class="box rpt-mvp">'+profile(mvp.code,'<span class="rpt-starface">'+face(mvp.code,112)+'</span><span class="rpt-startext"><span>'+star+'全场最佳</span><b>'+name(mvp.code)+'</b><small>'+names[ids[mvp.side]]+' · '+line+'</small></span><strong>'+mvp.rating.toFixed(1)+'</strong>'+ico('right',16))+'</section>'
- const metrics=[['possession','控球率','%'],['xg','预期进球'],['shots','射门'],['onTarget','射正'],['saves','扑救'],['passing','传球成功率','%'],['corners','角球'],['fouls','犯规'],['cards','黄牌'],['reds','红牌']]
+ const metrics=neutral?[['goals','进球'],['assists','助攻'],['saves','扑救'],['subs','替补登场'],['cards','黄牌'],['reds','红牌']]:[['possession','控球率','%'],['xg','预期进球'],['shots','射门'],['onTarget','射正'],['saves','扑救'],['passing','传球成功率','%'],['corners','角球'],['fouls','犯规'],['cards','黄牌'],['reds','红牌']]
  const statsPanel='<section class="box rpt-block rpt-stats"><div class="heading"><h3>'+ico('table')+'技术统计</h3><small>全场</small></div><div class="rpt-teamrow">'+ids.map((id,i)=>'<span class="'+sideClass(i)+'">'+badge(id,22)+names[id]+'</span>').join('')+'</div>'+metrics.map(([k,label,unit=''])=>{
   const a=stats[0][k]??0,b=stats[1][k]??0,total=a+b
   const num=n=>(k==='xg'?n.toFixed(2):n)+unit
@@ -170,15 +174,16 @@ function reportPage(round){
  }).join('')+'</section>'
  const caution='<span class="rpt-caution" role="img" aria-label="黄牌" title="黄牌"></span>'
  function eventRow(e){
-  if(e.kind==='sub')return '<div class="rpt-event rpt-sub"><time>46′</time>'+profile(e.actor,face(e.actor,42),'rpt-avatar')+'<div><div class="rpt-who"><b class="good">↑ 换上</b>'+profile(e.actor,name(e.actor))+'</div><small><b class="bad">↓ 换下</b>'+profile(e.out,name(e.out))+'</small></div>'+badge(ids[e.side],22)+'</div>'
+  if(e.kind==='sub')return '<div class="rpt-event rpt-sub"><time>'+e.minute+'′</time>'+profile(e.actor,face(e.actor,42),'rpt-avatar')+'<div><div class="rpt-who"><b class="good">↑ 换上</b>'+profile(e.actor,name(e.actor))+'</div><small><b class="bad">↓ 换下</b>'+profile(e.out,name(e.out))+'</small></div>'+badge(ids[e.side],22)+'</div>'
   const assist=e.assist==null?'':'<small>助攻　'+profile(e.assist,face(e.assist,22)+name(e.assist))+'</small>'
   const marker=e.score?'<b class="rpt-tally">'+e.score.join(' : ')+'</b>':e.kind==='red'?'<span class="redFlag" title="红牌"></span>':e.kind==='card'?caution:''
   const keeper=e.keeper==null?'':'<small>扑救　'+profile(e.keeper,face(e.keeper,22)+name(e.keeper))+'</small>'
   return '<div class="rpt-event rpt-'+e.kind+'"><time>'+e.minute+'′</time>'+profile(e.actor,face(e.actor,42),'rpt-avatar')+'<div><div class="rpt-who">'+badge(ids[e.side],18)+profile(e.actor,name(e.actor))+'</div><span>'+e.text+'</span>'+assist+keeper+'</div>'+marker+'</div>'
  }
- const halfLabel='<div class="rpt-halftime"><span>半场　'+half.join(' : ')+'</span></div>'
+ const halfLabel=!half?'':'<div class="rpt-halftime"><span>半场　'+half.join(' : ')+'</span></div>'
  const filter=goals.length?'<button class="rpt-filter" aria-pressed="false" onclick="const on=this.closest(\'.rpt-feed\').classList.toggle(\'rpt-goals\');this.setAttribute(\'aria-pressed\',on);this.textContent=on?\'全部事件\':\'只看进球\'">只看进球</button>':''
  const timeline='<section class="box rpt-block rpt-feed'+(events.length>10?' rpt-dense':'')+'"><div class="heading"><h3>'+ico('flag')+'比赛进程</h3>'+filter+'</div>'+events.filter(e=>e.minute<=45).map(eventRow).join('')+halfLabel+events.filter(e=>e.minute>45).map(eventRow).join('')+'</section>'
+ function managedReview(){
  const second=score.map((n,i)=>n-half[i]),swing=second[us]-second[them]
  let commentary='下半场'+(sum(second)===0?'双方均未破门。':names[s.id]+'打进 '+second[us]+' 球，丢 '+second[them]+' 球。')
  if(adjust===0&&second[us])commentary='加强进攻后，'+names[s.id]+'在下半场打进 '+second[us]+' 球。'
@@ -193,15 +198,19 @@ function reportPage(round){
   commentary+='第 '+leveler.minute+' 分钟，'+name(leveler.actor)+'为'+names[ids[leveler.side]]+'扳平比分。'
  }else commentary+='两队合计 '+(stats[0].onTarget+stats[1].onTarget)+' 次射正，全部被门将化解。'
  if(r.load)commentary+=' 开场战术适配度 '+r.load.fit+'，出场球员平均消耗 '+r.load.mean+' 点体能。'+name(r.load.drop.code)+'消耗最多，共 '+r.load.drop.amount+' 点。'
- const tactics='<section class="box rpt-block rpt-review"><h3>'+ico('event')+'战术复盘</h3><div>'+plans[plan][0]+ico('arrow',17)+changes[adjust][0]+'</div><p>'+commentary+'</p></section>'
- const other='<section class="box rpt-block rpt-others"><h3>'+ico('calendar')+'同轮其他赛果</h3><div>'+week(round).filter(m=>m[1]!==s.id&&m[2]!==s.id).map(([,a,b,x,y])=>'<div><span>'+names[a]+badge(a,20)+'</span><b>'+x+' : '+y+'</b><span>'+badge(b,20)+names[b]+'</span></div>').join('')+'</div></section>'
+ return '<section class="box rpt-block rpt-review"><h3>'+ico('event')+'战术复盘</h3><div>'+plans[plan][0]+ico('arrow',17)+changes[adjust][0]+'</div><p>'+commentary+'</p></section>'
+ }
+ const tactics=neutral?'':managedReview()
+ const other='<section class="box rpt-block rpt-others"><h3>'+ico('calendar')+'同轮其他赛果</h3><div>'+week(round).filter(m=>m[1]!==ids[0]&&m.length===5).map(m=>{const [,a,b,x,y]=m;return '<div><button onclick="fixtureReport('+s.games.indexOf(m)+')"><span>'+names[a]+badge(a,20)+'</span><b>'+x+' : '+y+'</b><span>'+badge(b,20)+names[b]+'</span></button></div>'}).join('')+'</div></section>'
  function gradeRow(p){
   const role=p.started===false?'替补':'首发'
-  const duration=role+' · '+(p.minutes??90)+' 分钟'+(p.positions?.length?' · '+p.positions.map(x=>roleZH[x.role]+' '+x.minutes+'′').join(' / '):'')
-  const figures=[p.goals&&p.goals+' 球',p.assists&&p.assists+' 助攻',p.saves&&p.saves+' 扑救'].filter(Boolean).join(' · ')
-  return profile(p.code,face(p.code,38)+'<span>'+name(p.code)+'<small>'+duration+'</small></span><small>'+(p.red?'<span class="redFlag" title="红牌"></span>':p.cards?caution:'')+figures+'</small><b>'+p.rating.toFixed(1)+'</b>'+ico('right',14))
+  const duration=role+' · '+(p.minutes??90)+' 分钟'+(p.positions?.length?' · '+p.positions.map(x=>roleZH[x.role]+' '+x.minutes+'′').join(' / '):p.role?' · '+roleZH[p.role]:'')
+  const figures=[p.own&&p.own+' 乌龙',p.goals&&p.goals+' 球',p.assists&&p.assists+' 助攻',p.saves&&p.saves+' 扑救'].filter(Boolean).join(' · ')
+  const yellows=p.yellow??(r.bookings||[]).filter(b=>b.code===p.code&&(!b.red||b.second)).length
+  const cards=caution.repeat(clamp(yellows,0,2))+(p.red?'<span class="redFlag" title="红牌"></span>':'')
+  return profile(p.code,face(p.code,38)+'<span>'+name(p.code)+'<small>'+duration+'</small></span><small>'+cards+figures+'</small><b>'+p.rating.toFixed(1)+'</b>'+ico('right',14))
  }
- const grades='<details class="box rpt-grades"><summary>出场球员评分<span>查看球员资料与六维能力</span></summary><div>'+ids.map((id,i)=>'<div><h3>'+badge(id,23)+names[id]+'</h3>'+ratings.filter(p=>p.side===i).map(gradeRow).join('')+'</div>').join('')+'</div></details>'
- return '<div class="rpt-page">'+heading+banner+'<div class="rpt-grid"><div class="rpt-sidebar">'+potm+statsPanel+tactics+'</div>'+timeline+'</div>'+grades+other+'<div class="lb-shortcuts">'+boardLinks()+'</div><div class="rpt-toolbar"><small>比赛事件、技术统计和评分均为模拟结果。</small>'+proceed+'</div></div>'
+ const grades='<details class="box rpt-grades"'+(neutral?' open':'')+'><summary>出场球员评分<span>点击球员查看档案</span></summary><div>'+ids.map((id,i)=>'<div><h3>'+badge(id,23)+names[id]+'</h3>'+ratings.filter(p=>p.side===i).map(gradeRow).join('')+'</div>').join('')+'</div></details>'
+ return '<div class="rpt-page">'+heading+banner+'<div class="rpt-grid"><div class="rpt-sidebar">'+potm+statsPanel+tactics+'</div><div class="arc-flow">'+(archive?.card||'')+(r.historical?'':timeline)+'</div></div>'+grades+other+'<div class="lb-shortcuts">'+boardLinks()+'</div><div class="rpt-toolbar"><small>'+(r.historical?'出场数据来自 FPL，评分和全场最佳为游戏估算。':'比赛事件、技术统计和评分均为模拟结果。')+'</small>'+proceed+'</div></div>'
 }
 

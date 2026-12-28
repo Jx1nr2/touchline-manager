@@ -83,6 +83,7 @@ function enterClub(id,load){
 }
 function resumeCareer(){nav(0)}
 function openReport(round){
+ viewedFixture=reportOrigin=null
  modal.close();page=6;viewRound=round;render();window.scrollTo(0,0)
 }
 function lineupBanner(){
