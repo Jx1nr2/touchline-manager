@@ -1,0 +1,38 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1d26"><title>英超主帅｜你的球队，你的赛季</title>
+<meta name="description" content="从英超第17轮接手你的球队，体验排兵布阵、转会谈判、比赛模拟与多赛季执教。支持手机和电脑浏览器，免费体验。">
+<meta property="og:type" content="website"><meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="英超主帅"><meta property="og:title" content="英超主帅｜你的球队，你的赛季">
+<meta property="og:description" content="20支英超球队 · 1005名球员 · 自由排阵、转会谈判、比赛模拟与多赛季执教。点击开始你的主帅生涯。">
+<meta property="og:url" content="https://jx1nr2.github.io/touchline-manager/share.html"><meta property="og:image" content="https://jx1nr2.github.io/touchline-manager/assets/share-cover-v1.jpg">
+<meta property="og:image:secure_url" content="https://jx1nr2.github.io/touchline-manager/assets/share-cover-v1.jpg">
+<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="英超主帅，20支球队、1005名球员、网页足球经理游戏">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="英超主帅｜你的球队，你的赛季"><meta name="twitter:description" content="排兵布阵、转会谈判、比赛模拟。手机电脑均可玩。"><meta name="twitter:image" content="https://jx1nr2.github.io/touchline-manager/assets/share-cover-v1.jpg">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at top,#224e4d,#0a1824 54%);color:#edf8f5;font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif;display:grid;place-items:center;padding:20px 16px 32px}
+main{max-width:560px;width:100%}.hero{overflow:hidden;border:1px solid #496e65;border-radius:18px;box-shadow:0 16px 48px #0005;background:#0b2430}.hero img{display:block;width:100%;height:auto}section{padding:23px 20px 20px}h1{margin:0 0 8px;font-size:30px;line-height:1.25}p{line-height:1.65;color:#bfcfd1;margin:8px 0}.pill{color:#8ee8c8;font-size:12px;letter-spacing:2px;font-weight:700}.btn{width:100%;display:block;text-align:center;padding:14px 12px;border-radius:10px;border:0;text-decoration:none;font:inherit;font-weight:750;margin-top:12px;cursor:pointer}.primary{background:#78ecc2;color:#092b2b}.secondary{background:#1c3741;color:#d6eeea;border:1px solid #4c6f73}.note{padding:15px 16px;border:1px solid #5d765d;border-radius:12px;background:#24342d;margin:18px 0 0}.note h2{font-size:17px;color:#a9f1d4;margin:0 0 6px}.note ol{padding-left:21px;margin:7px 0;color:#e0e9e5;line-height:1.65;font-size:14px}.url{font-size:12px;overflow-wrap:anywhere;width:100%;color:#b9d9ce;background:#0d2028;border:1px solid #4d686b;border-radius:6px;padding:10px;margin-top:7px}.small{font-size:12px;color:#9ab3b2;text-align:center;margin-top:15px}.plain{display:block;text-align:center;color:#9fe9d0;font-size:13px;margin:14px 0 0}.hidden{display:none!important}.status{min-height:20px;font-size:12px;color:#9be4ca;text-align:center;margin:6px 0}
+@media(max-width:380px){body{padding:12px 10px 24px}section{padding:17px 14px}h1{font-size:27px}}
+</style></head><body><main>
+<div class="hero"><img src="assets/share-cover-v1.jpg" alt="英超主帅：你的球队，你的赛季" width="1200" height="630"><section><div class="pill">TOUCHLINE MANAGER</div><h1>成为英超主帅</h1><p>20 支球队、1,005 名球员。排兵布阵、转会谈判、带队踢完属于你的赛季。</p>
+<div id="inapp" class="note hidden"><h2>建议在手机浏览器中游玩</h2><ol><li>点右上角的「···」</li><li>选择「在浏览器中打开」</li><li>若没有这个选项，复制游戏链接，到 Chrome、Safari 或系统浏览器粘贴打开。</li></ol><button id="copy" class="btn secondary">复制游戏链接</button><input class="url" id="gameurl" readonly value="https://jx1nr2.github.io/touchline-manager/" aria-label="游戏链接"><div class="status" id="status" role="status"></div></div>
+<a class="btn primary" id="play" href="./">立即进入游戏 →</a><a class="plain" href="./" id="direct">直接打开原游戏</a><p class="small" id="tip">免费网页游戏 · 无需注册 · 存档保存在浏览器</p></section></div>
+<p class="small">独立足球经理模拟作品，与英超及 EA 无官方关联。</p></main>
+<script>
+(function(){
+ const ua=navigator.userAgent||'',inApp=/MicroMessenger|\bQQ\/|Weibo|DingTalk|AlipayClient|BytedanceWebview|FBAN|FBAV|Instagram|Line\//i.test(ua);
+ const stay=new URLSearchParams(location.search).get('stay')==='1';
+ const game=new URL('./',location.href);
+ if(inApp){
+  document.getElementById('inapp').classList.remove('hidden');
+  document.getElementById('play').textContent='仍在当前浏览器打开 →';
+  document.getElementById('tip').textContent='内置浏览器可能限制游戏运行或外部浏览器跳转。';
+ }else if(!stay){
+  document.getElementById('tip').textContent='正在进入游戏…首次加载需要一点时间。';
+  setTimeout(()=>location.replace(game.href),800);
+ }
+ const field=document.getElementById('gameurl'),status=document.getElementById('status');
+ document.getElementById('copy').addEventListener('click',async()=>{
+   try{await navigator.clipboard.writeText(field.value);status.textContent='已复制，打开系统浏览器粘贴即可。'}
+   catch{field.focus();field.select();field.setSelectionRange(0,field.value.length);let copied=false;try{copied=document.execCommand('copy')}catch{}status.textContent=copied?'已复制，打开系统浏览器粘贴即可。':'已选中链接，请长按复制。'}
+ });
+})();
+</script></body></html>
