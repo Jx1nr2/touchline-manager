@@ -1,0 +1,262 @@
+[
+  {
+    "code": "ARS",
+    "badge": "badge0.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/3.svg",
+    "hero": "hero0.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/emirates-stadium-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/emirates-stadium/",
+    "credit": "Emirates Stadium. Photo: Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  {
+    "code": "MCI",
+    "badge": "badge1.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/43.svg",
+    "hero": "hero1.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/etihad-stadium-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/etihad-stadium/",
+    "credit": "Etihad Stadium. Photo: Cléria De Souza, CC BY 2.0, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "code": "BHA",
+    "badge": "badge2.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/36.svg",
+    "hero": "hero2.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/brighton-community-stadium-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/brighton-community-stadium/",
+    "credit": "Brighton Community Stadium. Photo: Dominic Alves from Brighton, England, CC BY 2.0, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:Falmer_Stadium_-_night.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "code": "LIV",
+    "badge": "badge3.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/14.svg",
+    "hero": "hero3.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/anfield-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/anfield/",
+    "credit": "Anfield. Photo: Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:Liverpool_anfield_road_stadium.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  {
+    "code": "LEE",
+    "badge": "badge4.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/2.svg",
+    "hero": "hero4.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/elland-road-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/elland-road/",
+    "credit": "Elland Road. Photo: Lufc83, CC BY-SA 3.0, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:Elland_Road_Stadium_panoramic_view_from_its_southeastearn_corner.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "code": "BRE",
+    "badge": "badge5.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/94.svg",
+    "hero": "hero5.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/brentford-community-stadium-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/brentford-community-stadium/",
+    "credit": "Brentford Community Stadium. Photo: AndyScott, CC BY-SA 4.0, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:Brentford_Community_Stadium_2020.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "code": "AVL",
+    "badge": "badge6.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/7.svg",
+    "hero": "hero6.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/villa-park-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/villa-park/",
+    "credit": "Villa Park. Photo: Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:Birmingham_aston_villa_park_stadium.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  {
+    "code": "NEW",
+    "badge": "badge7.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/4.svg",
+    "hero": "hero7.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/st-james-park-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/st-james-park/",
+    "credit": "St James’ Park. Photo: Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:Newcastle_st-james-park_stadium.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  {
+    "code": "HUL",
+    "badge": "badge8.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/88.svg",
+    "hero": "hero8.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/mkm-stadium-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/mkm-stadium/",
+    "credit": "MKM Stadium. Photo: Paul, CC BY-SA 3.0, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:KC_South_Stand.JPG",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "code": "CHE",
+    "badge": "badge9.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/8.svg",
+    "hero": "hero9.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/stamford-bridge-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/stamford-bridge/",
+    "credit": "Stamford Bridge. Photo: Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:London_Stamford_Bridge.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  {
+    "code": "BOU",
+    "badge": "badge10.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/91.svg",
+    "hero": "hero10.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/dean-court-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/dean-court/",
+    "credit": "Dean Court. Photo: Matthew Jackson, CC BY-SA 3.0, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:Deancourt_14092013_vblackpool.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "code": "TOT",
+    "badge": "badge11.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges-alt/6.svg",
+    "hero": "hero11.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/tottenham-hotspur-stadium-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/tottenham-hotspur-stadium/",
+    "credit": "Tottenham Hotspur Stadium. Photo: Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:London_Tottenham_Hotspur_Stadium.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  {
+    "code": "NFO",
+    "badge": "badge12.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/17.svg",
+    "hero": "hero12.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/city-ground-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/city-ground/",
+    "credit": "City Ground. Photo: Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:Nottingham_the_city_ground_stadium_forest.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  {
+    "code": "EVE",
+    "badge": "badge13.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/11.svg",
+    "hero": "hero13.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/hill-dickinson-stadium-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/hill-dickinson-stadium/",
+    "credit": "Hill Dickinson Stadium. Photo: Pete from Liverpool, UK, CC BY 2.0, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:Project_366_-217_040824_Approaching_Lift_Off_(53902389448).jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "code": "COV",
+    "badge": "badge14.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/9.svg",
+    "hero": "hero14.jpg",
+    "heroSource": "https://www.football-stadiums.co.uk/wp-content/uploads/coventry-arena-on-match-day-765px.jpg",
+    "sourcePage": "https://www.football-stadiums.co.uk/grounds/ricoh-arena/",
+    "credit": "Coventry Arena on Match Day. Photo: Amakuru, CC BY-SA 4.0, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:Coventry_Derby_October_2021_-_2.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "code": "SUN",
+    "badge": "badge15.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/56.svg",
+    "hero": "hero15.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/stadium-of-light-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/stadium-of-light/",
+    "credit": "Stadium of Light. Photo: Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:Sunderland_stadium_of_light.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  {
+    "code": "FUL",
+    "badge": "badge16.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/54.svg",
+    "hero": "hero16.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/craven-cottage-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/craven-cottage/",
+    "credit": "Craven Cottage. Photo: Kenneth Yarham, CC BY-SA 2.0, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:Craven_Cottage_Football_Ground_-_geograph.org.uk_-_778731.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "code": "CRY",
+    "badge": "badge17.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/31.svg",
+    "hero": "hero17.jpg",
+    "heroSource": "https://stadiumcapacities.com/wp-content/uploads/stadium-photos/selhurst-park-stadium.jpg",
+    "sourcePage": "https://stadiumcapacities.com/stadiums/selhurst-park/",
+    "credit": "Selhurst Park. Photo: Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:London_Selhurst_Park_crystal_palace_stadium_aerialview.JPG",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  {
+    "code": "IPS",
+    "badge": "badge18.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/40.svg",
+    "hero": "hero18.jpg",
+    "heroSource": "https://www.football-stadiums.co.uk/wp-content/uploads/unnamed-file.h-16.jpg",
+    "sourcePage": "https://www.football-stadiums.co.uk/grounds/portman-road/",
+    "credit": "Portman Road Aerial. Photo: John Fielding from Norwich, UK, CC BY 2.0, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:Portman_Road_aerial.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "code": "MUN",
+    "badge": "badge19.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/1.svg",
+    "hero": "hero19.jpg",
+    "heroSource": "https://www.football-stadiums.co.uk/wp-content/uploads/Old-Trafford-wikicommons-Abhijit-Tembhekar-750px.jpg",
+    "sourcePage": "https://www.football-stadiums.co.uk/leagues/premier-league/",
+    "credit": "Old Trafford. Photo: Abhijit Tembhekar from Pune, INDIA, CC BY 2.0, via Wikimedia Commons",
+    "original": "https://commons.wikimedia.org/wiki/File:View_of_Old_Trafford_from_East_Stand.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "code": "MID",
+    "badge": "badge20.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/25.svg"
+  },
+  {
+    "code": "WOL",
+    "badge": "badge21.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/39.svg"
+  },
+  {
+    "code": "WBA",
+    "badge": "badge22.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/35.svg"
+  },
+  {
+    "code": "STK",
+    "badge": "badge23.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/110.svg"
+  },
+  {
+    "code": "BIR",
+    "badge": "badge24.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/41.svg"
+  },
+  {
+    "code": "SOU",
+    "badge": "badge25.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/20.svg"
+  },
+  {
+    "code": "SWA",
+    "badge": "badge26.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/80.svg"
+  },
+  {
+    "code": "WHU",
+    "badge": "badge27.svg",
+    "badgeSource": "https://resources.premierleague.com/premierleague25/badges/21.svg"
+  }
+]

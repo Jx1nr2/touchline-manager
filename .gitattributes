@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# The single-file build embeds source line endings verbatim.
+src/** -text
+index.html -text -diff
+assets/** binary
+docs/*.png binary

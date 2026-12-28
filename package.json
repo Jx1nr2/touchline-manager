@@ -1,0 +1,11 @@
+{
+  "name": "touchline-manager",
+  "version": "1.0.0",
+  "description": "英超主帅 · 离线中文足球经理模拟游戏",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node scripts/build.cjs --check && node tests/season.cjs"
+  }
+}

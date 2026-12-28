@@ -1,0 +1,7 @@
+.story-ribbon{display:flex;align-items:center;flex-wrap:wrap;gap:8px 13px;margin:0 0 12px;font-size:13px;color:var(--soft)}
+.story-ribbon>span:first-child{font-weight:650;color:var(--club);border-left:3px solid;padding-left:8px;line-height:1.1}
+.story-ribbon .story-who{gap:5px;color:var(--white);font-size:13px}
+.story-ribbon .story-who:hover{color:var(--club)}
+.story-ribbon .story-who img{background:var(--bg);border-radius:50%;object-fit:contain}
+.story-ribbon .story-trail{margin-left:auto;color:var(--soft);font-size:12px}
+@media(max-width:600px){.story-ribbon{gap:7px 9px}.story-ribbon .story-trail{margin-left:0}.story-ribbon .story-who span{max-width:9em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}}

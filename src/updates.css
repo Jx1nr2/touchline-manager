@@ -1,0 +1,17 @@
+.fitnessNum{font-variant-numeric:tabular-nums;font-weight:750;color:#7fe3b1;white-space:nowrap}
+.fitnessNum.low{color:#ffca6e}.fitnessNum.tired{color:#ff867c}
+.footballer .posOvr{background:var(--club);color:var(--clubInk)}
+.footballer>small{white-space:nowrap}
+.fullProfile{margin:14px 0 0}.fullProfile>summary{cursor:pointer;color:var(--club);font-size:13px;padding:8px 0}
+.ability-profile .swaps button{min-height:80px;padding:10px;gap:10px;align-items:center}
+.ability-profile .swaps button>span{min-width:0;overflow-wrap:anywhere}
+.ability-profile .swaps button small{white-space:normal;line-height:1.55}
+.ability-profile .swaps button small b{color:var(--club)}
+.ability-profile .swaps button svg{flex-shrink:0}
+.turning{margin:12px 0;padding:13px;background:color-mix(in srgb,var(--club) 6%,#151b23);border-left:3px solid var(--club);border-radius:6px 10px 10px 6px}
+.turning b,.turning small,.dealSummary strong{display:block;line-height:1.65}
+.turning b,.dealSummary strong{color:var(--club);font-size:14px}
+.turning>div{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.turning button{font-size:12px;background:#202b37;border:1px solid #405061;min-height:35px;white-space:normal;padding:7px 10px;flex:1 1 175px}
+.turning button:hover{border-color:var(--club)}
+@media(max-width:610px){.ability-profile .swaps{grid-template-columns:1fr}.turning>div{gap:5px}.turning button{flex-basis:100%}.footballer>small{font-size:10px}.turning small{font-size:12px}}

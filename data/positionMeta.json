@@ -1,0 +1,3742 @@
+{
+  "17761": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "40383": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "49262": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "50175": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "54469": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "56979": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "59735": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "60307": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "60689": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "72147": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "75115": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "78916": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "80201": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "83299": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "84450": {
+    "subPosition": "Defensive Midfield",
+    "foot": "left"
+  },
+  "85633": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "86873": {
+    "subPosition": "Goalkeeper",
+    "foot": "left"
+  },
+  "88894": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "91651": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "93605": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "95658": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "97032": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "97846": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "98747": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "98980": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "101282": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "106611": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "106760": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "108416": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "108813": {
+    "subPosition": "Goalkeeper",
+    "foot": "left"
+  },
+  "109646": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "109745": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "111234": {
+    "subPosition": "Goalkeeper",
+    "foot": "left"
+  },
+  "114243": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "114283": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "116535": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "119090": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "119471": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "121709": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "122074": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "122798": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "122806": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "128295": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "135720": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "141746": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "146426": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "149484": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "152551": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "153133": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "153682": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "154043": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "154561": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "154566": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "155408": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "158499": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "159506": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "166477": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "166989": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "167074": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "167512": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "167825": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "168144": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "169432": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "169528": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "171287": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "171314": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "172649": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "172780": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "172850": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "173774": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "173878": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "174594": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "174874": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "176297": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "176420": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "177815": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "180135": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "180974": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "183015": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "184029": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "184341": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "184349": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "184667": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "191866": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "195384": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "195546": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "198869": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "199598": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "199796": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "199798": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "200089": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "200617": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "200720": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "200785": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "200834": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "201658": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "201666": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "201895": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "202993": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "204120": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "204480": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "204561": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "204580": {
+    "subPosition": "Defensive Midfield",
+    "foot": "left"
+  },
+  "204936": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "204968": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "205533": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "207189": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "207283": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "208706": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "209036": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "209046": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "209244": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "209289": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "209400": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "210156": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "210462": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "212314": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "214225": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "214285": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "214572": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "214590": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "215136": {
+    "subPosition": "Left-Back",
+    "foot": "right"
+  },
+  "215379": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "215413": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "216051": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "216055": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "216094": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "216616": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "216646": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "218543": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "219168": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "219847": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "219924": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "220237": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "220362": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "220627": {
+    "subPosition": "Right-Back",
+    "foot": "both"
+  },
+  "221389": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "221466": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "221820": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "222531": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "222683": {
+    "subPosition": "Attacking Midfield",
+    "foot": "both"
+  },
+  "222694": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "223094": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "223340": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "223827": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "224117": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "224967": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "225796": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "226182": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "226597": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "226944": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "226965": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "227444": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "229600": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "230001": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "231065": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "231416": {
+    "subPosition": "Left-Back",
+    "foot": "right"
+  },
+  "231747": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "232351": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "232413": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "232653": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "232787": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "232892": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "232928": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "240514": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "241117": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "242313": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "242882": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "242893": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "242898": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "243016": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "243298": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "243413": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "243526": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "243951": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "244042": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "244723": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "244850": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "244851": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "244858": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "244954": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "245719": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "247348": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "247412": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "247632": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "248056": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "248857": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "248875": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "249231": {
+    "subPosition": "Left Midfield",
+    "foot": "right"
+  },
+  "250199": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "424876": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "427623": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "427637": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "428580": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "430871": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "431639": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "432422": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "432714": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "432720": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "432830": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "433154": {
+    "subPosition": "Left Winger",
+    "foot": "left"
+  },
+  "433969": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "434399": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "434752": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "435997": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "437499": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "437505": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "437730": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "438234": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "439509": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "440089": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "440993": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "441164": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "441191": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "441264": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "441266": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "441302": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "442299": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "442967": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "443261": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "444102": {
+    "subPosition": "Centre-Forward",
+    "foot": "both"
+  },
+  "444180": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "444463": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "444765": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "445087": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "445122": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "446008": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "448047": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "448089": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "448104": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "449027": {
+    "subPosition": "Goalkeeper",
+    "foot": "left"
+  },
+  "449429": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "449434": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "450063": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "451284": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "451490": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "455084": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "456512": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "457569": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "458249": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "460028": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "460842": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "461102": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "462424": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "463034": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "463067": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "463210": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "463726": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "463981": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "465247": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "465351": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "465390": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "465642": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "465694": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "465730": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "466052": {
+    "subPosition": "Attacking Midfield",
+    "foot": "both"
+  },
+  "466075": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "466525": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "469142": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "469266": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "470551": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "472713": {
+    "subPosition": "Right-Back",
+    "foot": "both"
+  },
+  "472739": {
+    "subPosition": "Goalkeeper",
+    "foot": "left"
+  },
+  "472769": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "473284": {
+    "subPosition": "Goalkeeper",
+    "foot": "both"
+  },
+  "474120": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "475168": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "477064": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "477424": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "477555": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "480455": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "481624": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "482609": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "482616": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "482973": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "483067": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "484420": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "485055": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "485337": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "485711": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "486672": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "487053": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "487676": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "487838": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "488024": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "489639": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "489888": {
+    "subPosition": "Left Winger",
+    "foot": "left"
+  },
+  "490094": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "490884": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "491279": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "493250": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "494521": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "494595": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "494928": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "496181": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "496221": {
+    "subPosition": "Defensive Midfield",
+    "foot": "left"
+  },
+  "496661": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "498016": {
+    "subPosition": "Goalkeeper",
+    "foot": "left"
+  },
+  "498444": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "499169": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "499604": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "501459": {
+    "subPosition": "Left Midfield",
+    "foot": "left"
+  },
+  "502500": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "502697": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "503139": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "507433": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "508395": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "509416": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "510281": {
+    "subPosition": "Left Winger",
+    "foot": "left"
+  },
+  "510663": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "511499": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "512462": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "513086": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "513418": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "513466": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "513545": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "514254": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "514356": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "515046": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "516895": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "517052": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "522047": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "531442": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "532529": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "532605": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "533463": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "533646": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "536661": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "538007": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "538207": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "539142": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "540324": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "543158": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "543968": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "544877": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "547027": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "547701": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "547719": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "549912": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "549939": {
+    "subPosition": "Goalkeeper",
+    "foot": "left"
+  },
+  "550615": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "550864": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "551226": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "551466": {
+    "subPosition": "Centre-Forward",
+    "foot": "both"
+  },
+  "551499": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "554197": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "560262": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "560552": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "561245": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "568420": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "570794": {
+    "subPosition": "Right Midfield",
+    "foot": "right"
+  },
+  "571779": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "572584": {
+    "subPosition": "Right-Back",
+    "foot": ""
+  },
+  "575458": {
+    "subPosition": "Centre-Back",
+    "foot": "both"
+  },
+  "575476": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "575901": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "577016": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "577669": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "577725": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "578153": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "586309": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "587982": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "591386": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "592031": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "592984": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "593117": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "597462": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "606702": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "606745": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "606930": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "607464": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "608227": {
+    "subPosition": "Left Midfield",
+    "foot": "left"
+  },
+  "609873": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "610799": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "611695": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "611922": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "612855": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "614071": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "624773": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "624777": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "626751": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "627221": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "631000": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "631786": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "636852": {
+    "subPosition": "Central Midfield",
+    "foot": "both"
+  },
+  "637238": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "638987": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "647850": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "651426": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "653481": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "661888": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "690838": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "696104": {
+    "subPosition": "Defensive Midfield",
+    "foot": ""
+  },
+  "10016340": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10038721": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10074630": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10076762": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10077072": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10088865": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "10088965": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10108482": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10119620": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10120829": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10122260": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10122280": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10125383": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "10128714": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10131743": {
+    "subPosition": "Goalkeeper",
+    "foot": "left"
+  },
+  "10133768": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10134169": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10134283": {
+    "subPosition": "Goalkeeper",
+    "foot": "left"
+  },
+  "10134947": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10135743": {
+    "subPosition": "Defensive Midfield",
+    "foot": "left"
+  },
+  "10138213": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10140754": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10141438": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10142200": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10143564": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10144720": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10146804": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10149622": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10150451": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10155904": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10156898": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10159047": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10159135": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10159312": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10159317": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10162162": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10164126": {
+    "subPosition": "Goalkeeper",
+    "foot": "left"
+  },
+  "10164839": {
+    "subPosition": "Second Striker",
+    "foot": "left"
+  },
+  "10165334": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10165424": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10165764": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10166396": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10169213": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10170209": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10170257": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10170663": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10173247": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10173749": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10176203": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10176399": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10177812": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10177821": {
+    "subPosition": "Goalkeeper",
+    "foot": "both"
+  },
+  "10178747": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10178978": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10178980": {
+    "subPosition": "Second Striker",
+    "foot": "right"
+  },
+  "10179187": {
+    "subPosition": "Defensive Midfield",
+    "foot": "left"
+  },
+  "10179358": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10179571": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10180162": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10180174": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10181946": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10182627": {
+    "subPosition": "Right Midfield",
+    "foot": "right"
+  },
+  "10186381": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10188057": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "10188230": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10188306": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10188398": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10189026": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10189974": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10190161": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10191209": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10191360": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10192015": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10192060": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10193919": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10194748": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10196234": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10196339": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10196729": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10198832": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10199381": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10200910": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10203711": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10204082": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10204441": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10204669": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10205576": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10205653": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10205751": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10206114": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10206474": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10206863": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10207236": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10207288": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10207623": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10207834": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10208285": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10209579": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10210818": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10212330": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10214562": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10214740": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10216225": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10217319": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10217331": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10219022": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10219294": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10219316": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10219531": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10219713": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10220538": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10220714": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10221278": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10221690": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10222037": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10222176": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10222375": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10222529": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10222793": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10223122": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10223947": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10224074": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10225557": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "10225607": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "10227697": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10228298": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10228319": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10228507": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10228707": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10229018": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10229744": {
+    "subPosition": "Centre-Forward",
+    "foot": "both"
+  },
+  "10231050": {
+    "subPosition": "Left Winger",
+    "foot": "left"
+  },
+  "10231388": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10231618": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10231828": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10232089": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10232477": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10232662": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10233199": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10233654": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10234376": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10235453": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10235818": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10236721": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10238025": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10238296": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10238536": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10238544": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10238798": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10238906": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10238917": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10240109": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10240233": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10240533": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10240912": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10241029": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10241297": {
+    "subPosition": "Right-Back",
+    "foot": "both"
+  },
+  "10242439": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10243514": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10243844": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "10245243": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10245538": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10245623": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10246560": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10246847": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10248276": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10248699": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10249548": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10250284": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10250460": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10250465": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10251634": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10252107": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10252406": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10252447": {
+    "subPosition": "Right Midfield",
+    "foot": "right"
+  },
+  "10252971": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10255192": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10255344": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10255780": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10255850": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10256715": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10257267": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10257287": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10257390": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10257786": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10258158": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10258270": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10258307": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10258871": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10258909": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10258968": {
+    "subPosition": "Defensive Midfield",
+    "foot": "left"
+  },
+  "10259481": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10259743": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10259838": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10259871": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10259910": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10259975": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10261363": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10261616": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10262071": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10262491": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10264078": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10264175": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10265099": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10265140": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10265869": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10265995": {
+    "subPosition": "Centre-Back",
+    "foot": "both"
+  },
+  "10265997": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10267591": {
+    "subPosition": "Left Winger",
+    "foot": "left"
+  },
+  "10267804": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "10268591": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "10268720": {
+    "subPosition": "Centre-Forward",
+    "foot": ""
+  },
+  "10268782": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10268951": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10269136": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10270670": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10270817": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10271137": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10271244": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10271352": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10271769": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10272135": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10272694": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10272719": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10272745": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10272873": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10273424": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10273499": {
+    "subPosition": "Centre-Forward",
+    "foot": "both"
+  },
+  "10274197": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "10274217": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10274258": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10274745": {
+    "subPosition": "Left Winger",
+    "foot": "both"
+  },
+  "10274887": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10274913": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10275444": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10275844": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10275924": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10276067": {
+    "subPosition": "Left Winger",
+    "foot": "left"
+  },
+  "10276329": {
+    "subPosition": "Right-Back",
+    "foot": "both"
+  },
+  "10276636": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10276652": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10276654": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10276841": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10276996": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "10277206": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10277377": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10277441": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10278987": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10279738": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10279790": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10279904": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "10281122": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10282289": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10282646": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10282672": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10283375": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10283892": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10284804": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10284854": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10285150": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10285226": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10286176": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10286433": {
+    "subPosition": "Goalkeeper",
+    "foot": "left"
+  },
+  "10286582": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10286815": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10286828": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10286831": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10287005": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10287224": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10287430": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10287790": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10288472": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10288488": {
+    "subPosition": "Left Midfield",
+    "foot": "right"
+  },
+  "10288896": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10288897": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10288900": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10288901": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10289560": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10290044": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10290129": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10290141": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10290230": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10290375": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10290398": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10290418": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10290545": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10290591": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10290639": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10291281": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10291560": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10291616": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10291629": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10293347": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10295476": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10295515": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10297084": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10297220": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10297337": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10297345": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "10297360": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10297362": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10297373": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10297750": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10297829": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10298030": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10298349": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10298511": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10298524": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10300002": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10300912": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10300926": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10300961": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10301262": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10301416": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10301526": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10301684": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10303031": {
+    "subPosition": "Second Striker",
+    "foot": "right"
+  },
+  "10303296": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "10303821": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10303906": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10304011": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10304256": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10305589": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10305957": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10306263": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10306664": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10306991": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10307115": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10307390": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10307419": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10307713": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10307905": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10308246": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10308908": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "10308944": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10309185": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10309273": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10309570": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10309812": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10309838": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10310134": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10310216": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10310259": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10310452": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "10310640": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10310682": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10310692": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "10310883": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10311054": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10311118": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10312015": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10312659": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10312757": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10313361": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10314184": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10315213": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10316559": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10316609": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10318063": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10318389": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10318577": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10318773": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10319167": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10319285": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10319368": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10320074": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10320648": {
+    "subPosition": "Left Winger",
+    "foot": "left"
+  },
+  "10320882": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10320945": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10321061": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10321064": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10322652": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10322908": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10322913": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10322993": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10323113": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "10323118": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10323702": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10323790": {
+    "subPosition": "Goalkeeper",
+    "foot": "both"
+  },
+  "10323838": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "10323850": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10323970": {
+    "subPosition": "Goalkeeper",
+    "foot": "left"
+  },
+  "10323974": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10324097": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10324098": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10324256": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10324269": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10324289": {
+    "subPosition": "Goalkeeper",
+    "foot": "left"
+  },
+  "10324572": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10324660": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10324705": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10324820": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10325024": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10325056": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10329690": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10330041": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10330412": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10330552": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10331047": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10331057": {
+    "subPosition": "Centre-Forward",
+    "foot": "both"
+  },
+  "10331586": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10331636": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10332354": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10332411": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "10332549": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10332613": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10332684": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10332689": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10332862": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10333310": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10333837": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10333938": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10335240": {
+    "subPosition": "Goalkeeper",
+    "foot": "left"
+  },
+  "10335320": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10336355": {
+    "subPosition": "Left Winger",
+    "foot": "left"
+  },
+  "10336388": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "10336595": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10337011": {
+    "subPosition": "Centre-Back",
+    "foot": "left"
+  },
+  "10337970": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "10338266": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10338852": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10338854": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10339953": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10340677": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10340678": {
+    "subPosition": "Left Midfield",
+    "foot": "left"
+  },
+  "10340900": {
+    "subPosition": "Centre-Back",
+    "foot": "both"
+  },
+  "10341367": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10341494": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10342136": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10342763": {
+    "subPosition": "Centre-Forward",
+    "foot": "both"
+  },
+  "10342837": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10343114": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10344517": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10344844": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10345394": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10345581": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10345645": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10345905": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10346208": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10346612": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10346916": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10347009": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10347940": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10349185": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10349922": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10351379": {
+    "subPosition": "Left Midfield",
+    "foot": "right"
+  },
+  "10352179": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10353363": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10354334": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10354621": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10355061": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10355982": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10355997": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10355998": {
+    "subPosition": "Central Midfield",
+    "foot": "left"
+  },
+  "10356000": {
+    "subPosition": "Centre-Back",
+    "foot": "both"
+  },
+  "10356080": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10356536": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10357337": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10357425": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10357801": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "10358496": {
+    "subPosition": "Attacking Midfield",
+    "foot": "both"
+  },
+  "10359360": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10359370": {
+    "subPosition": "Defensive Midfield",
+    "foot": "both"
+  },
+  "10359754": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10360061": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10360235": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10361212": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10361258": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10362150": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10362585": {
+    "subPosition": "Goalkeeper",
+    "foot": "left"
+  },
+  "10362590": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10362674": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10362776": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10362794": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10364080": {
+    "subPosition": "Defensive Midfield",
+    "foot": "left"
+  },
+  "10364742": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10364761": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10365332": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10365789": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10366509": {
+    "subPosition": "Left Winger",
+    "foot": "both"
+  },
+  "10366510": {
+    "subPosition": "Goalkeeper",
+    "foot": "right"
+  },
+  "10366526": {
+    "subPosition": "Centre-Back",
+    "foot": "both"
+  },
+  "10366823": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10366885": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10366911": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10367168": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10367360": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10367743": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10367861": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10368325": {
+    "subPosition": "Defensive Midfield",
+    "foot": "left"
+  },
+  "10368992": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10370758": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10371557": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10371608": {
+    "subPosition": "Right-Back",
+    "foot": "right"
+  },
+  "10372232": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "10372260": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10373542": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10374621": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "10376056": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10376261": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10376423": {
+    "subPosition": "Defensive Midfield",
+    "foot": "left"
+  },
+  "10377170": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10377563": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10377768": {
+    "subPosition": "Right Winger",
+    "foot": "right"
+  },
+  "10377782": {
+    "subPosition": "Left-Back",
+    "foot": "left"
+  },
+  "10379012": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10379066": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10379088": {
+    "subPosition": "Central Midfield",
+    "foot": "both"
+  },
+  "10380286": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10380318": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10380795": {
+    "subPosition": "Left Winger",
+    "foot": "both"
+  },
+  "10381628": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10384170": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10384414": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10384482": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10384643": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10386466": {
+    "subPosition": "Left Winger",
+    "foot": "both"
+  },
+  "10386989": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10387204": {
+    "subPosition": "Attacking Midfield",
+    "foot": "right"
+  },
+  "10388601": {
+    "subPosition": "Defensive Midfield",
+    "foot": "right"
+  },
+  "10390389": {
+    "subPosition": "Centre-Forward",
+    "foot": "left"
+  },
+  "10390673": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10391034": {
+    "subPosition": "Left Winger",
+    "foot": "both"
+  },
+  "10396612": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10397392": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "10398709": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10399214": {
+    "subPosition": "Left-Back",
+    "foot": "right"
+  },
+  "10399278": {
+    "subPosition": "Right Winger",
+    "foot": "left"
+  },
+  "10399717": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10400352": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10401045": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10402479": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10402841": {
+    "subPosition": "Attacking Midfield",
+    "foot": "left"
+  },
+  "10402888": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10403232": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10403419": {
+    "subPosition": "Left Winger",
+    "foot": "right"
+  },
+  "10407196": {
+    "subPosition": "Centre-Forward",
+    "foot": "right"
+  },
+  "10408251": {
+    "subPosition": "Central Midfield",
+    "foot": "both"
+  },
+  "10408345": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  },
+  "10408539": {
+    "subPosition": "Attacking Midfield",
+    "foot": "both"
+  },
+  "10412232": {
+    "subPosition": "Centre-Back",
+    "foot": "right"
+  },
+  "10415438": {
+    "subPosition": "Central Midfield",
+    "foot": "right"
+  }
+}
